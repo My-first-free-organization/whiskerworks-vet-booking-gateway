@@ -9,7 +9,7 @@ export interface LaserPointerRequest {
 
 export class LaserPointerService {
   private readonly log = new Logger('laser-pointer');
-  private readonly maxRetries = 3;
+  private readonly maxRetries = 5;
 
   async handle(req: LaserPointerRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
